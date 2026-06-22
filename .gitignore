@@ -1,0 +1,18 @@
+# Node
+node_modules/
+dist/
+.env*
+npm-debug.log*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+storage.json
+
+# IDEs & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
